@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title> Contact | Familugba Oluwatosin - Student Portfolio </title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation Menu -->
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Me</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="planner.html">Academic Planner</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Page Header -->
+  <header class="page-header">
+    <h1>Let's Talk</h1>
+    <p>Question, opportunity, or just want to say hi? Drop a message below.</p>
+  </header>
+
+  <!-- Contact Form -->
+  <main class="form-container">
+
+    <div class="success-message" id="successMessage">
+      Message sent — thanks for reaching out, I'll get back to you soon.
+    </div>
+
+    <form id="contactForm" novalidate>
+
+      <!-- Name -->
+      <div class="form-group" id="nameGroup">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter your full name" />
+        <span class="error-message" id="nameError">Please enter your name.</span>
+      </div>
+
+      <!-- Email -->
+      <div class="form-group" id="emailGroup">
+        <label for="email">Email Address</label>
+        <input type="text" id="email" name="email" placeholder="Enter your email address" />
+        <span class="error-message" id="emailError">Please enter a valid email address.</span>
+      </div>
+
+      <!-- Phone -->
+      <div class="form-group" id="phoneGroup">
+        <label for="phone">Phone Number</label>
+        <input type="text" id="phone" name="phone" placeholder="Enter your phone number (digits only)" />
+        <span class="error-message" id="phoneError">Phone number must contain digits only.</span>
+      </div>
+
+      <!-- Message -->
+      <div class="form-group" id="messageGroup">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" placeholder="What's on your mind?"></textarea>
+        <span class="error-message" id="messageError">Please enter a message.</span>
+      </div>
+
+      <button type="submit" class="submit-btn">Send Message</button>
+
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Familugba Oluwatosin. All Rights Reserved.</p>
+  </footer>
+  <script src="contact.js"></script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Academic Planner | Familugba Oluwatosin - Student Portfolio</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation Menu -->
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Me</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="planner.html" class="active">Academic Planner</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Page Header -->
+  <header class="page-header">
+    <h1>Stay On Top Of It</h1>
+    <p>Add what's due, check it off, clear it out</p>
+  </header>
+
+  <!-- Planner -->
+  <main class="planner-container">
+
+    <!-- Task Input Form -->
+    <form class="task-form" id="taskForm">
+      <input
+        type="text"
+        id="taskInput"
+        placeholder="What do you need to get done?"
+        required
+      />
+      <button type="submit">Add Task</button>
+    </form>
+
+    <!-- Task Summary -->
+    <div class="task-summary">
+      <span id="totalCount">0 tasks</span>
+      <span id="completedCount">0 completed</span>
+    </div>
+
+    <!-- Task List (populated by JavaScript) -->
+    <ul id="taskList"></ul>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Familugba Oluwatosin. All Rights Reserved.</p>
+  </footer>
+  <script src="planner.js"></script>
+</body>
+</html>
